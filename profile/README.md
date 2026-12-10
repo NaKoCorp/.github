@@ -77,11 +77,11 @@ Barking is built in the open and paid for out of pocket. Sponsorships pay for wh
 
 | | Cost | Status |
 |---|---|---|
-| 🛰️ Public relay network: 6 VPS in France, the UK and Canada | ~$40 a month | Running, paid by us |
+| 🛰️ Public relay network: at least 6 relays, 2 per zone, in Europe and North America (8 today) | ~$45 a month | Running, paid by us |
 | 🛡️ Independent audit of the cryptography | One-time | Raising funds |
 | 📱 iOS and Android apps | Developer time | In progress |
 
-- **$6 a month keeps one relay online.** $40 a month covers the whole network.
+- **$6 a month keeps one relay online.** About $35 a month covers the 6-relay core, $50 the whole network with backups. Every expense and invoice is on the [transparency page](https://www.nakocorp.com/en/transparency/).
 - **From $100 a month**, your sponsorship goes to the audit fund.
 - Sponsors don't buy features or a say in the cryptography: everything stays open.
 
