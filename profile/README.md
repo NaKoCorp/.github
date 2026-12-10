@@ -73,9 +73,21 @@ Want to help the network grow? Run a relay:
 
 ## Support the work
 
-Barking is built in the open. Sponsorships pay for what a trustworthy messenger needs before anyone should rely on it: an independent security audit, a public relay network and the mobile apps.
+Barking is built in the open and paid for out of pocket. Sponsorships pay for what a trustworthy messenger needs before anyone should rely on it.
 
-**[Sponsor NakoCorp on GitHub](https://github.com/sponsors/NaKoCorp)**
+| | Cost | Status |
+|---|---|---|
+| 🛰️ Public relay network: 6 VPS in France, the UK and Canada | ~$40 a month | Running, paid by us |
+| 🛡️ Independent audit of the cryptography | One-time | Raising funds |
+| 📱 iOS and Android apps | Developer time | In progress |
+
+- **$6 a month keeps one relay online.** $40 a month covers the whole network.
+- **From $100 a month**, your sponsorship goes to the audit fund.
+- Sponsors don't buy features or a say in the cryptography: everything stays open.
+
+<p>
+  <a href="https://github.com/sponsors/NaKoCorp"><img src="https://img.shields.io/github/sponsors/NaKoCorp?label=Sponsor%20NakoCorp&logo=GitHub&color=ea4aaa&style=for-the-badge" alt="Sponsor NakoCorp on GitHub"></a>
+</p>
 
 ## Get involved
 
